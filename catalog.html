@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" href="style/catalog.css" />
+    <title>EduPro</title>
+  </head>
+  <body>
+    <section class="header">
+      <div class="container">
+        <div class="header-div">
+          <a href="index.html">
+            <div class="logo-div">
+              <img
+                src="img/components/logo-light.svg"
+                alt="logo"
+                width="40px" />
+              <h3>EduPro</h3>
+            </div>
+          </a>
+          <ul class="nav">
+            <li>
+              <a href="index_light.html">
+                <img src="img/components/sun.png" alt="" width="40px" />
+              </a>
+            </li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="index.html#section-education">Направления</a></li>
+            <li><a href="register.html">Войти</a></li>
+            <li><a href="profile.html">Личный кабинет</a></li>
+          </ul>
+
+          <div class="burger">
+            <input type="checkbox" id="burger-check" />
+            <label for="burger-check">
+              <img src="img/components/burger-light.svg" alt="" />
+            </label>
+
+            <div class="div-menu">
+              <ul class="burger-menu">
+                <li>
+                  <a href="index_light.html"
+                    ><img src="img/components/sun.png" alt=""
+                  /></a>
+                </li>
+                <li><a href="catalog.html">Каталог</a></li>
+                <li><a href="index.html#section-education">Направления</a></li>
+                <li><a href="register.html">Войти</a></li>
+                <li><a href="profile.html">Личный кабинет</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog-section">
+      <div class="container">
+        <input type="radio" name="category" id="all" checked />
+        <input type="radio" name="category" id="english-card" />
+        <input type="radio" name="category" id="math-card" />
+        <input type="radio" name="category" id="programming-card" />
+        <input type="radio" name="category" id="russian-card" />
+        <input type="radio" name="category" id="wrestling-card" />
+
+        <div class="catalog">
+          <input type="checkbox" id="desc-filter" />
+          <label for="desc-filter" class="desc-filters"></label>
+          <div class="filter-menu">
+            <h2>Фильтры</h2>
+            <ul class="info-list">
+              <li><label for="all" class="all">Все</label></li>
+              <li>
+                <label for="english-card" class="english">Английский</label>
+              </li>
+              <li><label for="math-card" class="math">Математика</label></li>
+              <li>
+                <label for="programming-card" class="programming"
+                  >Программирование
+                </label>
+              </li>
+              <li>
+                <label for="russian-card" class="russian">Русский язык</label>
+              </li>
+              <li>
+                <label for="wrestling-card" class="wrestling">Борьба</label>
+              </li>
+            </ul>
+            <div class="desc-filter"></div>
+          </div>
+          <div class="catalog-list">
+            <div class="cards">
+              <div class="card english" id="english-card">
+                <img src="img/components/course/course3.jpg" alt="course3" />
+                <h4>Английский 24/7</h4>
+                <h5>Английский</h5>
+                <h5>Сложность: 10/10</h5>
+                <h5>100 часов</h5>
+                <h5><b>11 000 Руб</b></h5>
+                <a href="category/english.html"><button>Перейти</button></a>
+              </div>
+              <!-- Карточка для Математики -->
+              <div class="card math" id="math-card">
+                <img src="img/components/course/course1.jpg" alt="Математика" />
+                <h4>Математика с нуля до PRO</h4>
+                <h5>Математика</h5>
+                <h5>Сложность: 9/10</h5>
+                <h5>120 часов</h5>
+                <h5><b>10 500 Руб</b></h5>
+                <a href="category/math.html"><button>Перейти</button></a>
+              </div>
+              <!-- Карточка для Программирования -->
+              <div class="card programming" id="programming-card">
+                <img
+                  src="img/components/course/course2.jpg"
+                  alt="Программирование" />
+                <h4>Основы Python и алгоритмов</h4>
+                <h5>Программирование</h5>
+                <h5>Сложность: 8/10</h5>
+                <h5>150 часов</h5>
+                <h5><b>13 000 Руб</b></h5>
+                <a href="category/program.html"><button>Перейти</button></a>
+              </div>
+              <!-- Карточка для Русского языка -->
+              <div class="card russian" id="russian-card">
+                <img
+                  src="img/components/course/course4.jpeg"
+                  alt="Русский язык" />
+                <h4>Грамотность и стилистика</h4>
+                <h5>Русский язык</h5>
+                <h5>Сложность: 7/10</h5>
+                <h5>80 часов</h5>
+                <h5><b>9 000 Руб</b></h5>
+                <a href="category/russian.html"><button>Перейти</button></a>
+              </div>
+              <!-- Карточка для Борьбы -->
+              <div class="card wrestling" id="wrestling-card">
+                <img src="img/components/course/course5.jpg" alt="Борьба" />
+                <h4>Основы самбо и дзюдо</h4>
+                <h5>Борьба</h5>
+                <h5>Сложность: 9/10</h5>
+                <h5>60 часов (практика)</h5>
+                <h5><b>12 000 Руб</b></h5>
+                <a href="category/wrestling.html"><button>Перейти</button></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="feadback">
+      <div class="container">
+        <div class="footer">
+          <div class="contact">
+            <p><b>Телефон:</b>8-800-123-45-67</p>
+            <p>
+              <b>E-mail:</b> <a href="mailto:info@edupro.ru">info@edupro.ru</a>
+            </p>
+          </div>
+          <div class="razdel">
+            <ul>
+              <li><a href="razdel/student.html">Студентам</a></li>
+              <li><a href="razdel/prepod.html">Преподавателям</a></li>
+              <li><a href="#hero-block">О платформе</a></li>
+              <li><a href="#partner-section">Контакты</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3><b>Навигация по сайту</b></h3>
+            <ul>
+              <li><a href="catalog.html">Каталог</a></li>
+              <li><a href="#section-education">Направления</a></li>
+              <li><a href="register.html">Войти</a></li>
+              <li><a href="profile.html">Личный кабинет</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

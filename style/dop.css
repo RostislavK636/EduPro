@@ -1,0 +1,14 @@
+.desc{
+    margin-left: 20px;
+}
+
+.desc ol{
+    margin-left: 50px;
+}
+
+@media (max-width:768px) {
+    .catalog{
+        display: block;
+    }
+    
+}

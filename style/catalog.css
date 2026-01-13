@@ -1,0 +1,95 @@
+.card{
+    height: 450px;
+}
+
+.catalog{
+    display: flex;
+    position: relative;
+}
+
+.info-list{
+    list-style: none;
+}
+
+.info-list li{
+    margin-block: 15px;
+}
+
+label:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+
+
+#all:checked ~ .catalog .card {
+    display: block;
+}
+
+#english-card:checked ~ .catalog .card:not(.english) {
+    display: none;
+}
+#english-card:checked ~ .catalog .card.english {
+    display: block;
+}
+
+#math-card:checked ~ .catalog .card:not(.math) {
+    display: none;
+}
+#math-card:checked ~ .catalog .card.math {
+    display: block;
+}
+
+#programming-card:checked ~ .catalog .card:not(.programming) {
+    display: none;
+}
+#programming-card:checked ~ .catalog .card.programming {
+    display: block;
+}
+
+#russian-card:checked ~ .catalog .card:not(.russian) {
+    display: none;
+}
+#russian-card:checked ~ .catalog .card.russian {
+    display: block;
+}
+
+#wrestling-card:checked ~ .catalog .card:not(.wrestling) {
+    display: none;
+}
+#wrestling-card:checked ~ .catalog .card.wrestling {
+    display: block;
+}
+
+.desc-filters{
+    position:fixed;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background: rgb(129, 129, 129);
+    bottom: 5px;
+}
+
+
+.desc-filters{
+    display: none;
+}
+
+@media (max-width:769px) {
+    .desc-filters{
+    display: block;
+}
+    .filter-menu{
+        display: none;
+        position: absolute;
+        background: #595959d6;
+        right: 0;
+        width: 100%;
+        text-align: center;
+    }
+    #desc-filter:checked ~ .filter-menu{
+        display: block;
+    }
+
+}
+

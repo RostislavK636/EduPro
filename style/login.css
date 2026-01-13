@@ -1,0 +1,47 @@
+
+.login-section{
+    min-height: 100vh;
+    text-align: center;
+    display: flex;
+    width: 100%;
+}
+form{
+    display: block;
+    background: #b2b2b2;
+    width: 80%;
+    margin: 50% auto;
+}
+
+#password-loos{
+    display: none;
+} 
+
+.loos-pas{
+    padding: 25px;
+    display: none;
+    background: #bdbdbd;
+    box-shadow: 0 0 0 550px #dadadadf;
+}
+
+.container{
+    position: relative;
+    width: 100%;
+}
+
+#password-loos:checked ~ .loos-pas{
+    display: block;
+    position: absolute;
+    top:50%;
+    left:50%;
+    transform: translate(-50%, -50%)
+}
+
+button{
+    margin-block: 20px;
+
+}
+
+#ps{
+    position: relative;
+    display: block;
+}

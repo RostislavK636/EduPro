@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" href="style/index-light.css" />
+    <title>EduPro</title>
+  </head>
+  <body>
+    <section class="header">
+      <div class="container">
+        <div class="header-div">
+          <a href="index.html">
+            <div class="logo-div">
+              <img
+                src="img/components/logo-light.svg"
+                alt="logo"
+                width="40px" />
+              <h3>EduPro</h3>
+            </div>
+          </a>
+          <ul class="nav">
+            <li>
+              <a href="index_light.html">
+                <img src="img/components/sun.png" alt="" width="40px" />
+              </a>
+            </li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="index.html#section-education">Направления</a></li>
+            <li><a href="register.html">Войти</a></li>
+            <li><a href="profile.html">Личный кабинет</a></li>
+          </ul>
+
+          <div class="burger">
+            <input type="checkbox" id="burger-check" />
+            <label for="burger-check">
+              <img src="img/components/burger-light.svg" alt="" />
+            </label>
+
+            <div class="div-menu">
+              <ul class="burger-menu">
+                <li>
+                  <a href="index_light.html"
+                    ><img src="img/components/sun.png" alt=""
+                  /></a>
+                </li>
+                <li><a href="catalog.html">Каталог</a></li>
+                <li><a href="index.html#section-education">Направления</a></li>
+                <li><a href="register.html">Войти</a></li>
+                <li><a href="profile.html">Личный кабинет</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="hero-block" class="hero-block">
+      <div class="container">
+        <div class="hero">
+          <div class="info-hero">
+            <h2>Лучшие профессиональные курсы онлайн</h2>
+            <p>
+              Образовательная онлайн-платформа для поиска, покупки и прохождения
+              профессиональных курсов и интенсивов!
+            </p>
+            <a href="#search"><button>Найти Курс</button></a>
+          </div>
+          <div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-slider">
+      <div class="container">
+        <div class="slider-container">
+          <input type="radio" name="slide" id="slide1" checked />
+          <input type="radio" name="slide" id="slide2" />
+          <input type="radio" name="slide" id="slide3" />
+          <div class="sliders">
+            <div class="slide slide1">
+              <img src="img/components/course/course1.jpg" alt="course1" />
+              <h4>Программирование за 2 дня</h4>
+              <h5>Программирование</h5>
+              <h5>5 часов</h5>
+              <h5><b>5 000 Руб</b></h5>
+              <a href="catalog.html"><button>Подробнее</button></a>
+            </div>
+            <div class="slide slide2">
+              <img src="img/components/course/course2.jpg" alt="course2" />
+              <h4>Математика за 7 дней</h4>
+              <h5>Математика</h5>
+              <h5>100 часов</h5>
+              <h5><b>50 000 Руб</b></h5>
+              <a href="catalog.html"><button>Подробнее</button></a>
+            </div>
+            <div class="slide slide3">
+              <img src="img/components/course/course3.jpg" alt="course3" />
+              <h4>Английский за 50 дней</h4>
+              <h5>Английский</h5>
+              <h5>200 часов</h5>
+              <h5><b>100 000 Руб</b></h5>
+              <a href="catalog.html"><button>Подробнее</button></a>
+            </div>
+          </div>
+          <div class="indicators">
+            <label class="indicator indicator1" for="slide1"></label>
+            <label class="indicator indicator2" for="slide2"></label>
+            <label class="indicator indicator3" for="slide3"></label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="search" class="search">
+      <div class="container">
+        <h2>Быстрый поиск</h2>
+        <input
+          type="text"
+          class="search-input"
+          list="search-list"
+          placeholder="Что вы ищите?" />
+
+        <datalist id="search-list">
+          <option value="Программирование"></option>
+          <option value="Английский"></option>
+          <option value="Математика"></option>
+        </datalist>
+
+        <a href="#section-education"><button>Поиск</button></a>
+      </div>
+    </section>
+
+    <section id="section-education" class="section-education">
+      <div class="container">
+        <h2>Направления обучения</h2>
+        <div class="cards">
+          <a href="catalog.html">
+            <div class="card">
+              <img src="img/components/course/course3.jpg" alt="course3" />
+              <h4>Английский</h4>
+              <h5>500 курсов</h5>
+            </div>
+          </a>
+          <a href="catalog.html">
+            <div class="card">
+              <img src="img/components/course/course2.jpg" alt="course2" />
+              <h4>Программирование</h4>
+              <h5>450 курсов</h5>
+            </div>
+          </a>
+          <a href="catalog.html">
+            <div class="card">
+              <img src="img/components/course/course1.jpg" alt="course1" />
+              <h4>Математика</h4>
+              <h5>99 курсов</h5>
+            </div>
+          </a>
+          <a href="catalog.html">
+            <div class="card">
+              <img src="img/components/course/course4.jpeg" alt="course4" />
+              <h4>Русский></h4>
+              <h5>10 курсов</h5>
+            </div>
+          </a>
+          <a href="catalog.html">
+            <div class="card">
+              <img src="img/components/course/course5.jpg" alt="course5" />
+              <h4>Борьба</h4>
+              <h5>45 курсов</h5>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="prefe">
+      <div class="container">
+        <h2>Преимущества платформы</h2>
+        <div class="cards">
+          <div class="card-pref">
+            <img class="pref-img" src="img/components/prefe/pref1.png" alt="" />
+            <h2>Сертификаты по окончании</h2>
+          </div>
+          <div class="card-pref">
+            <img class="pref-img" src="img/components/prefe/pref2.png" alt="" />
+            <h2>Практические задания</h2>
+          </div>
+          <div class="card-pref">
+            <img class="pref-img" src="img/components/prefe/pref3.png" alt="" />
+            <h2>Опытные преподаватели</h2>
+          </div>
+          <div class="card-pref">
+            <img class="pref-img" src="img/components/prefe/pref4.png" alt="" />
+            <h2>Поддержка студентов</h2>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="partner-section" class="partner-section">
+      <div class="container">
+        <h2>Партнеры</h2>
+        <div class="partner">
+          <img src="img/components/partner/alibaba.png" alt="" />
+          <img src="img/components/partner/axelbolt.jpg" alt="" />
+          <img src="img/components/partner/rostics.png" alt="" />
+        </div>
+      </div>
+    </section>
+
+    <section class="feadback">
+      <div class="container">
+        <div class="footer">
+          <div class="contact">
+            <p><b>Телефон:</b>8-800-123-45-67</p>
+            <p>
+              <b>E-mail:</b> <a href="mailto:info@edupro.ru">info@edupro.ru</a>
+            </p>
+          </div>
+          <div class="razdel">
+            <ul>
+              <li><a href="razdel/student.html">Студентам</a></li>
+              <li><a href="razdel/prepod.html">Преподавателям</a></li>
+              <li><a href="#hero-block">О платформе</a></li>
+              <li><a href="#partner-section">Контакты</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3><b>Навигация по сайту</b></h3>
+            <ul>
+              <li><a href="catalog.html">Каталог</a></li>
+              <li><a href="#section-education">Направления</a></li>
+              <li><a href="register.html">Войти</a></li>
+              <li><a href="profile.html">Личный кабинет</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

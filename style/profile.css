@@ -1,0 +1,72 @@
+
+.lk1{
+    display: flex;
+    height: 100vh;
+}
+
+.info-list{
+    list-style: none;
+}
+
+.info-list li{
+    margin-block: 15px;
+}
+
+.info-curs{
+    display: flex;
+    justify-content: space-between;
+}
+
+.cursi{
+    width: 80%;
+}
+
+.curs{
+    background: #868686;
+    padding: 15px;
+    border-radius: 15px;
+}
+
+.info-user{
+    margin-right: 20px;
+}
+
+#password-loos:checked ~ .loos-pas{
+    display: block;
+    position: absolute;
+    top:50%;
+    left:50%;
+    transform: translate(-50%, -50%)
+}
+.loos-pas{
+    padding: 25px;
+    display: none;
+    background: #bdbdbd;
+    box-shadow: 0 0 0 550px #dadadadf;
+}
+form{
+    display: block;
+    background: #b2b2b2;
+    width: 80%;
+    margin: 50% auto;
+}
+
+#password-loos{
+    display: none;
+} 
+
+
+@media (max-width:650px) {
+    .lk1{
+    display: inline;}
+
+    .info-list{
+        text-align: center;
+    }
+    
+.cursi{
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+}
